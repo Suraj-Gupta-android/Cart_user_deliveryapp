@@ -1,0 +1,29 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.idea/
+*.iml
+*.lock
+*.log
+
+# Android
+/android/app/debug/
+*.apk
+*.keystore
+
+# iOS
+ios/Flutter/Flutter.podspec
+Pods/
+*.xcworkspace
+*.xcuserstate
+
+# VS Code
+.vscode/
+
+# Optional: Mac/Linux temp files
+.DS_Store
+*.swp

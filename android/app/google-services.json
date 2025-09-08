@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "146732403224",
+    "project_id": "apna-bazar-e72a4",
+    "storage_bucket": "apna-bazar-e72a4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:146732403224:android:c40354112066a747c8516d",
+        "android_client_info": {
+          "package_name": "com.gyanvididgital.apnabazardeliveryapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmLmrjSCpqtwswgZKwLFP-nY28n4UtK9w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:146732403224:android:12cf0e45de324d64c8516d",
+        "android_client_info": {
+          "package_name": "com.gyanvidigital.apnabazardeliveryapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmLmrjSCpqtwswgZKwLFP-nY28n4UtK9w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:146732403224:android:0bc8485906db0923c8516d",
+        "android_client_info": {
+          "package_name": "com.gyanvidigital.apnabazarharraiyauserapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmLmrjSCpqtwswgZKwLFP-nY28n4UtK9w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
